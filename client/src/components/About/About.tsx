@@ -15,96 +15,88 @@ import ShadCn from '../../assets/ShadCn.png'
 import TypeScript from '../../assets/TypeScript.png'
 import My_SQL from '../../assets/My-Sql.png'
 
-interface IHeaderProps { }
+const skills = [
+    { src: Html, name: "HTML" },
+    { src: Css, name: "CSS" },
+    { src: Javascript, name: "JavaScript" },
+    { src: ReactLogo, name: "React", rounded: true },
+    { src: ReduxLogo, name: "Redux" },
+    { src: Tailwind, name: "Tailwind CSS", rounded: true },
+    { src: Bootstrap, name: "Bootstrap" },
+    { src: NodeLogo, name: "Node.js" },
+    { src: Mongodb, name: "MongoDB" },
+    { src: Express, name: "Express.js" },
+    { src: ShadCn, name: "Shadcn UI" },
+    { src: TypeScript, name: "TypeScript" },
+    { src: My_SQL, name: "MySQL" },
+];
 
-const About: React.FunctionComponent<IHeaderProps> = () => {
-
+const About: React.FunctionComponent = () => {
     return (
-        <div>
-            <div className='bg-gray-100 py-12'>
-                <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
-                    <div className='text-center'>
-                        <h2 className='text-base text-red-600 font-semibold tracking-wide uppercase'>About Me</h2>
-                        <p className='mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl'>Hi, I'm Navin Singh</p>
-                        <p className='mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto'>
-                            A Full-Stack Developer with expertise in web development, SEO and the MERN stack.
+        <div className="bg-[#f8fafc] min-h-screen">
+            {/* Hero */}
+            <section className="relative bg-[#0f172a] text-white overflow-hidden">
+                <div className="absolute inset-0">
+                    <div className="absolute -top-40 -right-40 w-80 h-80 bg-indigo-500/20 rounded-full blur-3xl" />
+                    <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-purple-500/20 rounded-full blur-3xl" />
+                </div>
+                <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
+                    <p className="text-indigo-400 font-semibold text-sm uppercase tracking-wider mb-3">About Me</p>
+                    <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight">
+                        Hi, I'm <span className="gradient-text">Navin Singh</span>
+                    </h1>
+                    <p className="mt-4 text-lg text-gray-400 max-w-2xl mx-auto">
+                        A Full-Stack Developer with expertise in web development, SEO, and the MERN stack.
+                    </p>
+                </div>
+            </section>
+
+            <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                {/* Journey & Skills Grid */}
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                    {/* Journey */}
+                    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-8">
+                        <h3 className="text-2xl font-bold text-gray-900 mb-4">My Journey</h3>
+                        <p className="text-gray-600 leading-relaxed">
+                            I started my journey in web development with a passion for creating intuitive and scalable applications. With proficiency in the MERN stack (MongoDB, Express.js, React, and Node.js), I have built many frontend as well as backend projects. My projects demonstrate my ability to integrate powerful backend solutions with sleek, user-friendly frontend designs.
                         </p>
+                        <img src={MernStack} alt="MERN Stack" className="mt-6 rounded-lg w-48" />
                     </div>
-                    <div className='mt-10'>
-                        <div className='grid grid-cols-1 gap-12 lg:grid-cols-2'>
-                            <div>
-                                <h3 className='text-2xl font-semibold text-gray-900'>My Journey</h3>
-                                <p className='mt-4 text-lg text-gray-600'>
-                                    I started my journey in web development with a passion for creating intuitive and scalable applications. With proficiency in the MERN stack (MongoDB, Express.js, React, and Node.js), I have built many frontend as well as backend Projects. My projects demonstrate my ability to integrate poweful backend solutions with sleek, user-friendly frontend designs.
-                                </p>
-                                <img src={MernStack} alt="" className='p-2 rounded-lg w-52 mt-4' />
-                            </div>
-                            <div className='border border-red-200 rounded-lg md:p-7 py-7  flex flex-col gap-8 items-center shadow-lg shadow-red-300'>
-                                <h3 className='text-2xl font-semibold text-red-600'>Skills & Expertise</h3>
-                                <div className='flex items-center justify-center flex-wrap gap-3'>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={Html} alt="" className='w-10' />
-                                        <span className='font-semibold'>HTML</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={Css} alt="" className='w-8' />
-                                        <span className='font-semibold'>CSS</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={Javascript} alt="" className='w-10' />
-                                        <span className='font-semibold'>Javascript</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={ReactLogo} alt="" className='w-8 rounded-full' />
-                                        <span className='font-semibold'>React</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={ReduxLogo} alt="" className='w-8' />
-                                        <span className='font-semibold'>Redux</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={Tailwind} alt="" className='w-8 rounded-full' />
-                                        <span className='font-semibold'>Tailwind Css</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={Bootstrap} alt="" className='w-10' />
-                                        <span className='font-semibold'>Bootstrap</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={NodeLogo} alt="" className='w-10' />
-                                        <span className='font-semibold'>Node Js</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center  w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={Mongodb} alt="" className='w-10' />
-                                        <span className='font-semibold'>Mongodb</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={Express} alt="" className='w-10' />
-                                        <span className='font-semibold'>Express Js</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={ShadCn} alt="" className='w-9' />
-                                        <span className='font-semibold'>Shadcn Ui</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={TypeScript} alt="" className='w-9' />
-                                        <span className='font-semibold'>TypeScript</span>
-                                    </div>
-                                    <div className='border border-red-300 flex items-center gap-1 w-max px-2 py-1 rounded-lg shadow-md shadow-red-300'>
-                                        <img src={My_SQL} alt="" className='w-9' />
-                                        <span className='font-semibold'>My-SQL</span>
-                                    </div>
+
+                    {/* Skills */}
+                    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-8">
+                        <h3 className="text-2xl font-bold text-gray-900 mb-6">Skills & Expertise</h3>
+                        <div className="flex flex-wrap gap-3">
+                            {skills.map((skill) => (
+                                <div
+                                    key={skill.name}
+                                    className="flex items-center gap-2 px-3 py-2 bg-gray-50 border border-gray-200 rounded-xl hover:border-indigo-300 hover:bg-indigo-50 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 group"
+                                >
+                                    <img
+                                        src={skill.src}
+                                        alt={skill.name}
+                                        className={`w-8 h-8 object-contain ${skill.rounded ? 'rounded-full' : ''}`}
+                                    />
+                                    <span className="text-sm font-medium text-gray-700 group-hover:text-indigo-600 transition-colors duration-200">
+                                        {skill.name}
+                                    </span>
                                 </div>
-                            </div>
+                            ))}
                         </div>
                     </div>
-                    <div className='mt-12'>
-                        <h3 className='text-2xl font-semibold text-gray-900'>More About Me</h3>
-                        <p className='mt-4 text-lg text-gray-600'>
+                </div>
+
+                {/* More About Me */}
+                <div className="mt-10 bg-white rounded-2xl border border-gray-100 shadow-sm p-8">
+                    <h3 className="text-2xl font-bold text-gray-900 mb-4">More About Me</h3>
+                    <div className="text-gray-600 leading-relaxed space-y-4">
+                        <p>
                             I am always energetic and eager to learn new techniques, staying up-to-date with the latest technology trends. I am also a quick learner, able to adapt to new technologies and programming languages swiftly.
-
+                        </p>
+                        <p>
                             My ongoing studies in Computer Science provide me with a robust foundation in programming and a deep understanding of the technical aspects of web development.
-
+                        </p>
+                        <p>
                             I am currently seeking opportunities to collaborate with a team of talented developers to create innovative and user-friendly products.
                         </p>
                     </div>
